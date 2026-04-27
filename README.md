@@ -26,9 +26,9 @@ detection-par-signature/
 │
 └── File_Simulation/              # Fichiers de simulation (NON malveillants)
     ├── test_malveillant1.txt     # Exemple de fichier malveillant
-    └── test_malveillant1.zip   # Exemple de fichier malveillant compresser qui echappe à la                            detection
+    └── test_malveillant1.zip   # Exemple de fichier malveillant compresser qui echappe à la detection
     ├── code_malveillant.py     # Exemple de code malveillant
-    └── code_malveillant_obfusquer.py   # Exemple de code malveillant obfusquer qui echappe à la                                    detection
+    └── code_malveillant_obfusquer.py   # Exemple de code malveillant obfusquer qui echappe à la detection
         
 ```
 
