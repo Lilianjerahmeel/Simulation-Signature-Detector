@@ -1,0 +1,7 @@
+import base64
+
+encoded = b'CmRlZiB0ZXN0X2hhc2goKToKICAgIHByaW50KCJDZWNpIGRlbW9udHJlIGxhIGxpbWl0ZSBkZSBsYSBkZXRlY3Rpb24gcGFyIHNpZ25hdHVyZSBsb3JzcXVlIGxlIGNvZGUgZXN0IG9iZnVzcXVlciIpCgp0ZXN0X2hhc2goKQo='
+
+decoded = base64.b64decode(encoded).decode()
+
+exec(decoded)
