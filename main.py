@@ -68,7 +68,9 @@ def choisir_fichier_verifier():
         file_entry_verify.insert(0, os.path.basename(f))
         file_entry_verify.config(state="readonly")
         info_label.config(text="Fichier sélectionné. Cliquez sur Scanner.", fg="#aaaaaa")
-        result_label.config(text="")
+        result_label.config(state="normal")
+        result_label.delete("1.0", tk.END)
+        result_label.config(state="disabled")
         hash_md5_label.config(text="")
         hash_sha256_label.config(text="")
 
