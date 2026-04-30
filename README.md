@@ -1,6 +1,6 @@
 # 🔍 Détection par Signature (Hash)
 
-Un outil de simulation pédagogique de la **détection de malwares par signature cryptographique**, développé en Python avec une interface graphique Tkinter. Ce projet illustre le fonctionnement de base des antivirus modernes qui s'appuient sur des bases de données de signatures (hash MD5 / SHA-256) pour identifier des fichiers malveillants.
+Un outil de simulation pédagogique de la **détection de malwares par signature cryptographique**, développé en Python avec une interface graphique Tkinter. Ce projet illustre le fonctionnement de base des antivirus modernes qui s'appuient sur des bases de données de signatures pour identifier des fichiers malveillants.
 
 > ⚠️ **Avertissement** : Ce projet est réalisé dans un but **strictement éducatif**. Les fichiers contenu dans le dossier "File_Simulation" présents dans le dépôt sont des **fichiers de simulation** créés uniquement pour tester le programme. Ils ne contiennent **aucun code malveillant** et ne représentent **aucune menace réelle**.
 
