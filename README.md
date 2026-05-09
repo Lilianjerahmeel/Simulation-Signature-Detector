@@ -107,8 +107,10 @@ Aucune installation de dépendances externes n'est nécessaire.
 - **Limites de la détection par signature** : cette approche ne peut pas détecter les malwares inconnus (zero-day) ou les variantes obfusquées.
 
 ---
+## 👤 Auteur
+**YANGUENDJI Jerahmeel Lilian** - [Email](mailto:liyanguendji@gmail.com) | [LinkedIn](https://linkedin.com/in/lilian-yanguendji)
 
-
+---
 ## 📄 Licence
 
 Ce projet est distribué à des fins **éducatives uniquement**. Toute utilisation à des fins malveillantes est strictement interdite.
