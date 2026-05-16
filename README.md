@@ -91,7 +91,7 @@ L'application comporte trois pages accessibles via une sidebar latérale :
 ### Lancer le programme
 
 ```bash
-git clone https://github.com/Lilianjerahmeel/Simulation-Signature-Detector.git
+git clone https://github.com/lilian133/Simulation-Signature-Detector.git
 cd Simulation-Signature-Detector
 python main.py
 ```
